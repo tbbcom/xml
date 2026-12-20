@@ -24,7 +24,7 @@
   "author": "The Bukit Besi",
   "license": "MIT",
   "devDependencies": {
-    "@xmldom/xmldom": "^0.9.10",
+    "@xmldom/xmldom": "^0.9.12",
     "xpath": "^0.0.32"
   }
 }
